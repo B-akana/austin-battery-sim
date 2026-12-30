@@ -1,0 +1,11 @@
+# virtual environment
+.venv/
+
+# raw data: large downloaded files
+data/raw/
+
+# jupyter autosave files
+.ipynb_checkpoints/
+
+# python bytecode cache
+__pycache__/
